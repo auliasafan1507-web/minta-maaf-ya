@@ -25,9 +25,9 @@ submitName.addEventListener('click', () => {
   apologyCard.style.display = 'block';
 
   const apologyTitle = apologyCard.querySelector('h1');
-  apologyTitle.textContent = `${nickname}, aku minta maaf 🥺💖`;
+  apologyTitle.textContent = `cayank Q, acu minta maaf setulus tulusnya dari lubuk Hti aQ, please ya maafin Aq😔`;
 
-  apologyText.innerHTML = `Aku gak bermaksud bikin kamu kesel.<br>Maafin aku, ya? 😢`;
+  apologyText.innerHTML = `Q ga bermaksud bikin kamu cebel, bete & badmood 🥺.<br>maafin acu, ya? pwis .. 😢💔`;
 });
 
 noBtn.addEventListener('click', () => {
@@ -41,8 +41,8 @@ noBtn.addEventListener('click', () => {
 
 yesBtn.addEventListener('click', () => {
   popup.classList.add('active');
-  popupTitle.textContent = `Makasih ya, ${nickname} 💕`;
-  popupMsg.textContent = `Aku janji gak bakal bikin kamu kesel lagi 🥺✨`;
+  popupTitle.textContent = `maaci cayank Q udh maafin Aq 💕`;
+  popupMsg.textContent = `aQu janji ga bakal bikin kamu cebel agi 😍😘🥰`;
   generateHearts();
   setTimeout(() => {
 	popup.classList.remove('active');
